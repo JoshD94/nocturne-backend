@@ -1,10 +1,10 @@
+import os
 from openai import OpenAI
 from midiutil import MIDIFile
 from midi2audio import FluidSynth
 
 
-api_key = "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"
-client = OpenAI(api_key=api_key)
+client = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
 
 
 mood = 'sad'
@@ -98,5 +98,3 @@ def create_midi(midi_format, file_name):
 # TODO: make code blocks different
 # print()
 # print(completion.choices[0].message.content)
-# legacy api key: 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
-# project api key: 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
